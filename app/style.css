@@ -1,0 +1,39 @@
+/* Nền chung cho toàn site. Chỉ định dạng thẻ ở mức tối thiểu; bố cục từng khu nằm trong CSS riêng của khu đó. */
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--font)}
+h1,h2,h3{margin:0;line-height:1.2;color:var(--ink)}
+h1{color:var(--brand-green);letter-spacing:-.03em}
+h2{font-size:clamp(22px,3.2vw,30px);letter-spacing:-.02em}
+h3{font-size:20px;margin-top:12px}
+p{color:var(--muted)}
+a{color:var(--brand-green);text-underline-offset:4px}
+a:hover{color:var(--brand-green-hover)}
+img{max-width:100%}
+:focus-visible{outline:var(--focus);outline-offset:3px}
+
+button,select,input{font:inherit}
+button,select{min-height:44px}
+button{cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 15px;border-radius:var(--radius-sm);font-weight:650}
+button:hover:not(:disabled){border-color:var(--line-strong)}
+button:disabled{opacity:.55;cursor:default}
+select{border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:5px 11px;background:var(--surface);color:var(--ink);max-width:100%}
+input[type=email],input[type=password],input[type=text]{min-height:44px;border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:8px 10px;background:var(--surface);color:var(--ink)}
+label{font-weight:650}
+input[type=radio]{accent-color:var(--brand-green)}
+
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:left}
+th,td{padding:10px;border-bottom:1px solid var(--line)}
+thead{background:var(--paper)}
+
+/* Nút dùng chung: một nút cam cho hành động chính, viền xanh cho hành động phụ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:var(--radius-sm);font-weight:700;text-decoration:none;border:1.5px solid transparent;cursor:pointer}
+.btn-primary,button.btn-primary{background:var(--brand-orange);color:var(--on-orange);border-color:var(--brand-orange)}
+.btn-primary:hover,button.btn-primary:hover:not(:disabled){background:var(--brand-orange-hover);border-color:var(--brand-orange-hover);color:var(--on-orange)}
+.btn-secondary,button.btn-secondary{background:var(--surface);color:var(--brand-green);border-color:var(--brand-green)}
+.btn-secondary:hover,button.btn-secondary:hover:not(:disabled){background:var(--green-50);color:var(--brand-green);border-color:var(--brand-green)}
+
+/* Nhãn chuyên mục nhỏ phía trên tiêu đề */
+.eyebrow{display:block;font-size:.875rem;font-weight:650;color:var(--brand-orange-text)}
+.seo-featured a:focus-visible,.blog-grid a:focus-visible{outline-offset:-4px}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}

@@ -1,0 +1,11 @@
+.env*
+!.env.example
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Tai lieu, anh mau va thu muc cong cu (khong dua len repo)
+*.pdf
+samples/
+.opencode/
+.unslop-anything/

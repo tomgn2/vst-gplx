@@ -1,0 +1,73 @@
+/* Trang công khai: trang chủ, trang hạng, trang chủ đề, danh sách cẩm nang */
+.seo-wrap{width:min(var(--container),100%);margin:auto;padding-inline:24px}
+.seo-main{padding-top:24px}
+.seo-buttons{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+
+.seo-hero{display:grid;grid-template-columns:1fr 1.15fr;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden}
+.seo-hero-copy{padding:clamp(22px,3.4vw,44px);align-self:center;border-left:6px solid var(--brand-orange)}
+.seo-hero h1,.seo-detail h1,.seo-group h2{text-wrap:balance}
+.seo-hero h1,.seo-detail h1{font-size:clamp(32px,5vw,54px);line-height:1.1;margin:0 0 16px}
+.seo-hero p{max-width:48ch}
+.seo-hero-photo,.seo-card-photo{position:relative;overflow:hidden;background:var(--green-50)}
+.seo-hero-photo{min-height:340px}
+.seo-hero-photo img,.seo-card-photo img{object-fit:cover}
+
+.seo-group{margin-block:36px}
+.seo-group>h2{margin-bottom:8px}
+.seo-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.seo-routes article,.seo-featured article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.seo-routes article,.seo-routes .seo-card-copy{display:flex;flex-direction:column}
+.seo-routes .seo-card-copy{flex:1}
+.seo-grades{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.seo-grades a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 12px;background:var(--green-50);font-weight:650;border-radius:var(--radius-sm);text-decoration:none}
+.seo-grades a:hover{background:var(--green-100)}
+.seo-routes article:first-child img{object-position:center 30%}
+.seo-routes h3{margin-top:0}
+.seo-card-photo{aspect-ratio:2.4}
+.seo-card-copy{padding:14px 18px 18px}
+.seo-card-copy h3{margin:4px 0}
+.seo-card-copy p{margin:6px 0 10px}
+
+.seo-legacy{background:var(--warning-bg);border-left:4px solid var(--brand-orange);padding:18px 20px;border-radius:0 var(--radius-sm) var(--radius-sm) 0}
+.seo-legacy p{color:var(--ink)}
+
+.seo-featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+.seo-featured .seo-card-photo{aspect-ratio:2.1}
+.seo-featured a{display:block;text-decoration:none}
+.seo-featured a:hover h3{text-decoration:underline}
+.seo-featured h3{color:var(--ink);font-size:1rem}
+.seo-more{display:inline-block;margin-top:14px;font-weight:650}
+
+.seo-faq details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 16px;margin-top:8px}
+.seo-faq summary{cursor:pointer;font-weight:700;color:var(--ink)}
+.seo-faq details p{margin:8px 0 0}
+
+.seo-detail{padding-block:28px 24px}
+.seo-detail h1{margin-top:15px}
+.seo-detail p{max-width:72ch}
+.seo-detail section{margin-block:24px}
+.seo-grade{display:grid;grid-template-columns:1.45fr 1fr;margin-top:16px;border-radius:var(--radius);overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.seo-grade>div:first-child{padding:clamp(20px,3vw,36px)}
+.seo-grade h1{margin:0;font-size:clamp(28px,3.3vw,40px)}
+.seo-grade-photo{position:relative;min-height:260px}
+.seo-grade-photo img{object-fit:cover}
+@media(max-width:900px){
+  .seo-grade{display:block}
+  .seo-grade-photo{display:none}
+}
+
+@media(max-width:720px){
+  .seo-wrap{padding-inline:14px}
+  .seo-hero{grid-template-columns:1fr}
+  .seo-hero-copy{border-left:0;border-top:6px solid var(--brand-orange)}
+  .seo-main{padding-top:14px}
+  .seo-hero-copy,.seo-grade>div:first-child{padding:18px}
+  .seo-buttons{gap:8px}
+  .seo-buttons .btn{flex:1 1 max-content;padding-inline:10px}
+  .seo-grade .btn{font-size:.94rem}
+  .seo-grades a{flex:1 1 auto;padding-inline:8px}
+  .seo-hero-photo{min-height:0;aspect-ratio:2;order:-1}
+  .seo-group{margin-block:26px}
+  .seo-featured{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:490px){.seo-routes,.seo-featured{grid-template-columns:1fr}}

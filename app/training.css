@@ -1,0 +1,12 @@
+.training{width:min(var(--container),100%);margin:auto;padding:clamp(16px,4vw,40px);overflow-wrap:anywhere}
+.training-fields{border:0;padding:0;margin:0;min-inline-size:0}
+.training-panel{margin-block:16px;padding:clamp(14px,3vw,24px);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.training-actions{display:flex;align-items:end;flex-wrap:wrap;gap:8px 14px;margin-block:12px}
+.training-form{display:grid;gap:12px;max-width:36rem}
+.training-panel li img{display:block;max-height:300px;object-fit:contain}
+.training label{display:grid;gap:4px;max-width:100%;min-width:0}
+.training input:not([type=checkbox]),.training select{width:100%;min-height:44px}
+.training .training-consent{display:flex;align-items:start;gap:10px;font-weight:500}
+.training-consent input{margin-top:5px}
+.training summary{cursor:pointer;padding-block:8px;font-weight:700}
+.training-error{padding:12px;background:var(--danger-bg);color:var(--danger)}
